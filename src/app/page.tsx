@@ -299,12 +299,14 @@ function SiteFooter() {
 
         {/* Wordmark */}
         <Reveal>
-          <p
-            aria-hidden="true"
-            className="mt-14 select-none whitespace-nowrap bg-[linear-gradient(180deg,color-mix(in_oklab,var(--color-foreground)_28%,transparent),transparent_92%)] bg-clip-text text-center font-display text-[11.5vw] font-extrabold leading-[0.9] tracking-tighter text-transparent"
-          >
-            PAYAL PATEL
-          </p>
+          <div className="@container mt-14">
+            <p
+              aria-hidden="true"
+              className="select-none whitespace-nowrap bg-[linear-gradient(180deg,color-mix(in_oklab,var(--color-foreground)_28%,transparent),transparent_92%)] bg-clip-text text-center font-display text-[15cqw] font-extrabold leading-[0.9] tracking-tighter text-transparent"
+            >
+              PAYAL PATEL
+            </p>
+          </div>
         </Reveal>
 
         {/* Bottom bar */}
