@@ -181,7 +181,7 @@ const skillGroups = [
   },
   {
     icon: Handshake,
-    title: "Client Onboarding",
+    title: "Client Onboardings",
     image: skillOnboarding,
     items: [
       "Discovery & requirement mapping",
